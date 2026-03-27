@@ -1,0 +1,53 @@
+.cartitem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cartitem table {
+    width: 50%;
+    font-size: 20px;
+    text-align: center;
+}
+
+.orderheading {
+    font-size: 23px;
+}
+
+.addressheading {
+    border-bottom: 1px solid grey;
+    margin: 35px 4% 0px 4%;
+    font-size: 36px;
+    padding: 0 37px;
+}
+
+.address {
+    padding: 2% 6% 0% 6%;
+}
+
+
+.address h4 {
+    display: inline;
+    font-size: 20px;
+    margin: 0 15px;
+}
+
+.address span {
+    display: block;
+}
+
+.address p {
+    display: inline;
+    font-size: 20px;
+}
+.placeorder{
+    display: flex;
+    justify-content: center;
+}
+.placeorder button{
+    font-size: 20px;
+    padding: 9px 12px;
+    color: white;
+    background-color: transparent;
+    border: 1px solid white;
+}

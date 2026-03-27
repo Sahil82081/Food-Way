@@ -1,0 +1,66 @@
+.profile {
+    display: flex;
+    justify-content: center;
+    gap: 26%;
+    padding: 110px 0;
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.line {
+    margin: 2% 10%;
+    border: 2px solid #808080c2;
+}
+
+.profileimg {
+    display: flex;
+    flex-direction: column;
+}
+
+.profileimg input {
+    padding: 7px;
+    font-size: 20px;
+    outline: none;
+    color: white;
+    background-color: transparent;
+    border: 2px solid white;
+}
+
+.infofield {
+    display: flex;
+    margin: 25px;
+    gap: 20px;
+}
+
+.infofield label {
+    font-size: 25px;
+}
+
+.infofield input,
+.infofield textarea {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 2.4px solid white;
+    color: white;
+    font-size: 19px;
+    padding: 5px 11px;
+}
+
+.profileimg img {
+    height: 400px;
+}
+
+.profilerditbtn button {
+    font-size: 24px;
+    padding: 4px 12px;
+    margin: 25px;
+    background-color: #7d6d6d;
+    color: white;
+    border: 1px solid white;
+}

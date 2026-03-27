@@ -1,0 +1,57 @@
+.addresscontainer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.addresscontainer form{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.addresstable {
+    width: 50%;
+}
+
+.selectionfield {
+    text-align: center;
+}
+
+.addressfield {
+    display: flex;
+    justify-content: center;
+    font-size: 21px;
+}
+
+.addressfield b {
+    font-size: 21px;
+    margin: 8px;
+}
+
+.proccedbtn {
+    width: 50%;
+}
+
+.proccedbtn button {
+    font-size: 22px;
+    padding: 6px 8px;
+    border: 1px solid white;
+    color: white;
+    background-color: #7d6d6d;
+    margin-top: 25px;
+    cursor: pointer;
+
+}
+.addressheading{
+    font-size: 35px;
+}
+.add_address_btn{
+    font-size: 22px;
+    padding: 6px 16px;
+    color: white;
+    background-color: #7d6d6d;
+    border: 0.3px solid white;
+    cursor: pointer;
+    margin: 0 50px;
+}

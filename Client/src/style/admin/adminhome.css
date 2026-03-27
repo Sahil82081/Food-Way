@@ -1,0 +1,118 @@
+.admin_container table {
+    width: 100%;
+    text-align: center;
+    font-size: 21px;
+}
+
+.adminstatus span {
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 6px 22px;
+    color: white;
+}
+
+.add_detail_btn {
+    color: white;
+}
+
+.add_detail_btn:hover {
+    color: rgba(254, 0, 254, 0.345);
+}
+
+.color_green_true {
+    background-color: rgba(129, 233, 129, 0.817);
+
+}
+
+.color_red_false {
+    background-color: rgba(241, 115, 115, 0.968);
+}
+
+.admin_option_line {
+    border: 2px solid rgba(128, 128, 128, 0.828);
+    margin: 50px 105px 50px 105px;
+}
+
+.adminoptions ul {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.adminoptions ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 27px;
+}
+
+.active_btn {
+    border-bottom: 2px solid white;
+    padding: 7px;
+}
+
+.admin_address {
+    border: 1px solid white;
+    padding: 16px 25px;
+
+}
+
+.admin_container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.userinfo_box {
+    padding: 10px 70px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+}
+
+.userinfo_box b {
+    margin-right: 25px;
+}
+
+.address_box {
+    display: flex;
+}
+
+.admin_address div {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.dishname {
+    display: flex;
+    flex-direction: column;
+}
+
+.admin_order_grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.hotelreq {
+    width: 100%;
+    text-align: center;
+    font-size: 25px;
+}
+
+.Accept_btn {
+    background-color: rgb(139 223 139 / 52%);
+    color: white;
+    font-size: 22px;
+    padding: 10px 15px;
+    border: 2px solid white;
+}
+
+.Reject_btn {
+    background-color: rgb(255 93 93 / 62%);
+    color: white;
+    font-size: 22px;
+    padding: 10px 15px;
+    border: 2px solid white;
+}

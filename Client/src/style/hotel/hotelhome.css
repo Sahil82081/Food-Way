@@ -1,0 +1,67 @@
+.search_field {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px 30px;
+
+}
+
+.search_field input {
+    font-size: 22px;
+    padding: 5px 15px;
+    width: 40vw;
+}
+
+.search_field button {
+    font-size: 25px;
+    padding: 0 15px;
+    border: 1px solid white;
+    background-color: #7d6d6d;
+    color: white;
+}
+
+.dishes {
+    width: 100%;
+    text-align: center;
+}
+
+.dishes tr th {
+    font-size: 25px;
+}
+
+.removebtn,
+.editbtn {
+    font-size: 20px;
+    padding: 6px 15px;
+    border: 1px solid white;
+    color: white;
+}
+
+.removebtn {
+    background-color: #ff000030;
+}
+
+.editbtn {
+    background-color: #0080002b;
+}
+
+.dishes tr td {
+    font-size: 20px;
+}
+
+.dishesimg {
+    height: 120px;
+}
+
+.searchbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.searchbar button{
+    font-size: 25px;
+    padding: 3.5px 15px;
+    border: 1px solid white;
+    background-color: #7d6d6d;
+    color: white;
+}

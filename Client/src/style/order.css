@@ -1,0 +1,105 @@
+.ordertab {
+    border-top: 3px solid grey;
+    padding: 42px 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+}
+
+.orderoption {
+    color: white;
+    text-decoration: none;
+    color: #dadada;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.unactive_color {
+    border: none;
+}
+
+.active_color {
+    border-bottom: 2px solid white;
+    padding-bottom: 10px;
+}
+
+.order {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 30px;
+}
+
+.orderhoteldetail {
+    display: flex;
+    justify-content: space-between;
+}
+
+.orderhoteldetail p {
+    font-size: 20px;
+}
+
+.orderdetail {
+    padding: 20px 7%;
+    border: 2px solid white;
+    width: 59%;
+    border-radius: 30px;
+}
+
+.orderhoteldetail img {
+    height: 90px;
+}
+
+.orderdetail hr {
+    margin: 10px 0;
+    border: 2px solid #80808075;
+}
+
+.dishinfo table {
+    margin: 15px 0;
+    width: 100%;
+    text-align: center;
+    font-size: 20px;
+}
+
+.orderaddress {
+    display: flex;
+}
+
+.orderdetail p {
+    font-size: 22px;
+    margin-left: 10px;
+}
+
+.orderaddress h2 {
+    width: 118px;
+    margin: 5px 0;
+}
+
+.emptyheading {
+    color: grey;
+}
+
+.orderline {
+    border: 2px solid grey;
+    margin: 0 10% 50px 10%;
+}
+
+.view_hotel_menu {
+    color: white;
+    font-size: 17px;
+}
+
+.color_yellow {
+    color: yellow;
+}
+
+.color_green {
+    color: green;
+}
+
+.color_red {
+    color: red;
+
+}

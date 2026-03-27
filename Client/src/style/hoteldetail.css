@@ -1,0 +1,68 @@
+.hotel {
+    display: flex;
+    justify-content: center;
+    gap: 25%;
+}
+
+.hoteldetail {
+    padding-top: 6%;
+    display: flex;
+    flex-direction: column;
+}
+
+.hoteldetail h1 {
+    font-size: 63px;
+}
+
+.hoteldetail p {
+    font-size: 21px;
+    color: #b0aeae;
+    padding-left: 40px;
+}
+
+.menu {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.menu hr {
+    border: 2px solid #80808099;
+    margin: 17px 175px;
+}
+
+.menu table {
+    width: 100%;
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+.menu table tr th {
+    padding: 18px;
+}
+
+.dishimg {
+    height: 157px;
+}
+
+.addbtn {
+    padding: 10px 12px;
+    border: 1px solid white;
+    background-color: #7d6d6d;
+    color: white;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.addbtn:hover {
+    background-color: #5f5454;
+}
+.quantityicon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+.quantityicon img{
+    height: 30px;
+}

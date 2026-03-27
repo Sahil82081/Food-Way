@@ -1,0 +1,56 @@
+.hotelorders h1 {
+    text-align: center;
+}
+
+.hotelorderfield {
+    display: flex;
+    justify-content: center;
+}
+
+.hotelorders {
+    display: flex;
+    flex-direction: column;
+    gap: 49px;
+}
+
+.hotelorderfield div {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 32px;
+}
+
+.hotelorderfield span {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.hotelorderfield span p {
+    font-size: 25px;
+}
+
+.hotelorderfield hr {
+    border: 2px solid grey;
+    margin: 10px;
+}
+
+.hotelorderfield table {
+    text-align: center;
+    width: 100%;
+    font-size: 20px;
+}
+
+.RejAccebtn {
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.RejAccebtn button {
+    font-size: 23px;
+    padding: 5px 10px;
+    background-color: #7d6d6d;
+    color: white;
+}

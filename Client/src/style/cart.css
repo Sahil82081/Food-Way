@@ -1,0 +1,93 @@
+ .cartcontainer {
+     display: flex;
+     gap: 30px;
+     padding: 30px;
+     height: 67vh;
+ }
+
+ .cart {
+     text-align: center;
+     width: 75%;
+ }
+
+ .cart hr {
+     border: 2px solid rgba(128, 128, 128, 0.76);
+     margin: 23px 50px 30px 50px;
+ }
+
+ .cart h1 {
+     font-size: 30px;
+ }
+
+ .cart table {
+     width: 100%;
+ }
+
+ .cart table th {
+     font-size: 25px;
+ }
+
+ .cart table td {
+     font-size: 21px;
+ }
+
+ .cartdishimg {
+     height: 100px;
+ }
+
+ .sidecart {
+     width: 18%;
+     border: 2.5px solid rgba(208, 203, 203, 0.588);
+     border-radius: 20px;
+     padding: 20px;
+     display: flex;
+     flex-direction: column;
+     gap: 20px;
+     max-height: 380px
+ }
+
+ .sidecart h1 {
+     font-size: 26px;
+ }
+
+ .sidecart hr {
+     border: 2px solid rgba(128, 128, 128, 0.76);
+ }
+
+ .left {
+     text-align: left;
+ }
+
+ .right {
+     text-align: right;
+ }
+
+ .sidecart table {
+     font-size: 20px;
+ }
+
+ .checkoutbtn {
+     font-size: 19px;
+     padding: 8px 15px;
+     border: 1px solid white;
+     background-color: #7d6d6d;
+     color: white;
+ }
+
+ .emptycart {
+     display: flex;
+     flex-direction: column;
+     text-align: center;
+     height: 60vh;
+ }
+
+ .emptycart h1 {
+     color: grey;
+     margin-top: 107px;
+     font-size: 39px;
+ }
+
+ .emptyline {
+     border: 2px solid grey;
+     margin: 23px 120px -25px 120px;
+ }

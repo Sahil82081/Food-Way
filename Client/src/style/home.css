@@ -1,0 +1,116 @@
+
+@media only screen and (max-width: 430px) {
+    .container h1 {
+        font-size: 5vw !important;
+    }
+
+    .search_field input {
+        font-size: 18px !important;
+    }
+
+    .search_field button {
+        font-size: 20px !important;
+    }
+
+    .container {
+        margin: 3% 6% !important;
+        border-radius: 39px !important;
+    }
+
+}
+
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #7d6d6d;
+    margin: 5% 9%;
+    border: 1px solid;
+    border-radius: 68px;
+    padding: 45px;
+}
+
+.container h1 {
+    font-size: 4vw;
+}
+
+.search_field {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px 30px;
+
+}
+
+.search_field input {
+    font-size: 22px;
+    padding: 5px 15px;
+    width: 40%;
+}
+
+.search_field button {
+    font-size: 25px;
+    padding: 0 15px;
+    border: 1px solid white;
+    background-color: #7d6d6d;
+    color: white;
+}
+
+.shops {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.shop {
+    border: 1px solid white;
+    margin: 0 86px;
+    border-radius: 30px;
+    margin: 2% 6% 0 6%;
+}
+
+.shop table {
+    width: 100%;
+}
+
+.shopimg {
+    text-align: center;
+}
+
+.shopimg img {
+    height: 170px;
+}
+
+.shopattributes th {
+    font-size: 23px;
+    padding-top: 10px;
+}
+
+.shopdes p {
+    font-size: 20px;
+}
+
+.timing {
+    text-align: center;
+    font-size: 22px;
+}
+
+.hotel_home_img img {
+    width: 23vw;
+}
+
+
+
+
+@media only screen and (max-width: 730px) {
+
+    .shopimg img {
+        height: 21vw;
+    }
+
+    .shopdes h1 {
+        font-size: 4vw;
+
+    }
+}

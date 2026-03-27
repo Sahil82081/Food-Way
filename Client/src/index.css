@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap');
+
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  background-color: #242424;
+  color: white;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 30px;
+}
+
+nav span {
+  font-size: 35px;
+  font-weight: bold;
+  padding: 10px;
+}
+
+nav ul {
+  display: flex;
+  gap: 100px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 23px;
+}
+
+nav ul li {
+  list-style-type: none;
+}
+
+@media only screen and (max-width: 430px) {
+  nav {
+    display: block;
+    text-align: center;
+  }
+
+  nav ul {
+    gap: 8%;
+    justify-content: center;
+    margin-top: 19px;
+  }
+
+  nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 4.4vw;
+  }
+}
